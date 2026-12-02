@@ -7,7 +7,7 @@
 
 
 from functools import lru_cache
-from SecretCode.impure import reverse_list1, reverse_list2
+from SupplementaryCode.impure import reverse_list1, reverse_list2
 
 # Example of a pure function
 # Whenever you need the sum of two numbers, you can safely replace the computation with its result.

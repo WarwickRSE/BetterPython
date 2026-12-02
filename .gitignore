@@ -3,3 +3,5 @@ __pycache__/
 *.pstats
 *.dot
 .DS_Store
+data_for_streaming_test.txt
+*.png

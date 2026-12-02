@@ -65,8 +65,8 @@ def integrate(positions, velocities, masses, dt):
 
     nplanets = np.shape(masses)[0]
     vprime = np.zeros(np.shape(velocities))
-    pout = np.zeros([nplanets,2])
-    vout = np.zeros([nplanets,2])
+    pout = np.zeros((nplanets,2))
+    vout = np.zeros((nplanets,2))
 
     #Calculate forces on planets and update velocities to half timestep
     #Note the lower bound of p1. No force on sun. Set to 0 to include this effect
@@ -119,8 +119,8 @@ def run():
     dt = min_porb/10.0
     nits = int(np.ceil(max_porb/dt))
 
-    pin = np.zeros([nplanets,2, nits+1])
-    vin = np.zeros([nplanets,2, nits+1])
+    pin = np.zeros((nplanets,2, nits+1))
+    vin = np.zeros((nplanets,2, nits+1))
 
     pin[:,0,0] = radii
     vin[:,1,0] = vorb
