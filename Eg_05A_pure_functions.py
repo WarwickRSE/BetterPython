@@ -1,11 +1,3 @@
-# Caching can only safely be used with pure functions.
-# If you are unfamiliar with the concept of pure functions, we will briefly explore it here.
-# A pure function has the following properties:
-# 1. It always produces the same output for the same input.
-# 2. It does not have any side effects (e.g., modifying global variables, changing the state of an object, etc.).
-# 3. Any call to the function can be replaced with its output value without changing the program's behavior.
-
-
 from functools import lru_cache
 from SupplementaryCode.impure import reverse_list1, reverse_list2
 
@@ -28,8 +20,16 @@ def add2(a, b):
     print(f"Adding {a} and {b}")
     return a + b
 
-
+#ENTRY POINT
 if __name__ == "__main__":
+    # Caching can only safely be used with pure functions.
+    # If you are unfamiliar with the concept of pure functions, we will briefly explore it here.
+    # A pure function has the following properties:
+    # 1. It always produces the same output for the same input.
+    # 2. It does not have any side effects (e.g., modifying global variables, changing the state of an object, etc.).
+    # 3. Any call to the function can be replaced with its output value without changing the program's behavior.
+
+
     # Let's demonstrate that add_to_list is impure by prining the same list before and after calling the function.
     my_list = [1, 2, 3]
     print("Before calling add_to_list:", my_list)

@@ -1,25 +1,25 @@
-# What is profiling?
-# Profiling means collecting metrics that measure the performance of a program during its execution.
-# The simplest types of profilers measure the time taken by each function or line of code to execute and 
-# the number of times each function/line is called (hot-path or hotspot profiling).
-# This information can be used to identify performance bottlenecks in a program.
-# NOTE: Running a profiler on a program may slow it down significantly.
-
-# We will focus on function-level hot-path profiling with cProfile, but there are other perfomance metrics that may be of interest,
-# such as line-level timings, memory usage or low-level hardware performance.
-# This kind of information can be collected using more advanced profilers not covered here.
-# For some other profilers that can be used with Python, see https://sig-rpc.github.io/profilers/python/
-
-# cProfile is part of the Python standard library.
-# It is a command-line tool that can be used to profile a Python program and generate a report of the profiling results.
-# It can also be used as a module to profile a specific function or block of code within a program.
-
 import cProfile
 import pstats
 from SupplementaryCode import planets
 
-
+#ENTRY POINT
 if __name__ == "__main__":
+
+    # What is profiling?
+    # Profiling means collecting metrics that measure the performance of a program during its execution.
+    # The simplest types of profilers measure the time taken by each function or line of code to execute and 
+    # the number of times each function/line is called (hot-path or hotspot profiling).
+    # This information can be used to identify performance bottlenecks in a program.
+    # NOTE: Running a profiler on a program may slow it down significantly.
+
+    # We will focus on function-level hot-path profiling with cProfile, but there are other perfomance metrics that may be of interest,
+    # such as line-level timings, memory usage or low-level hardware performance.
+    # This kind of information can be collected using more advanced profilers not covered here.
+    # For some other profilers that can be used with Python, see https://sig-rpc.github.io/profilers/python/
+
+    # cProfile is part of the Python standard library.
+    # It is a command-line tool that can be used to profile a Python program and generate a report of the profiling results.
+    # It can also be used as a module to profile a specific function or block of code within a program.
 
     # We will look at an example code that calculates the orbits of the planets in our solar system around the sun.
     # (As an N body gravitational system)

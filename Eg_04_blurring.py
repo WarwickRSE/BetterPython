@@ -1,21 +1,3 @@
-# One of the main reasons why Python is slower than languages like C/C++ or Fortan is that it is an interpreted language.
-# This means that Python code is read, translated into machine code and executed line by line at runtime.
-# For compiled languages, the translation into machine code is a separate step so that execution can be much faster.
-# To combine the advantages of an interpreted language with the speed of compiled languages, we often use a hybrid
-# approach where performance-critical parts of the code are implemented in a compiled language and then called from Python.
-# This is the approach taken by many popular Python libraries such as NumPy, SciPy etc.
-# Hence, if an optimised implementation of a function is available in a library, using it is often the easiest way to improve 
-# the performance of Python code.
-
-# In this example we will look at the performance of a custom implmentation of a Gaussian blur and
-# compare it to the performance of OpenCV's implementation.
-# We will then use scipy to improve the performance of our custom implementation.
-
-# What is a Gaussian blur?
-# A common image processing technique that creates a blurring effect by averaging the 
-# pixels in a neighborhood around each pixel, with the weights of the neighboring pixels determined 
-# by a Gaussian function.
-
 import matplotlib.pyplot as plt
 import numpy as np
 import cv2
@@ -60,7 +42,25 @@ def blur_image(image, kernel_size=5, sigma=1):
 
     return blurred_image
 
+#ENTRY POINT
 if __name__ == "__main__":
+    # One of the main reasons why Python is slower than languages like C/C++ or Fortan is that it is an interpreted language.
+    # This means that Python code is read, translated into machine code and executed line by line at runtime.
+    # For compiled languages, the translation into machine code is a separate step so that execution can be much faster.
+    # To combine the advantages of an interpreted language with the speed of compiled languages, we often use a hybrid
+    # approach where performance-critical parts of the code are implemented in a compiled language and then called from Python.
+    # This is the approach taken by many popular Python libraries such as NumPy, SciPy etc.
+    # Hence, if an optimised implementation of a function is available in a library, using it is often the easiest way to improve 
+    # the performance of Python code.
+
+    # In this example we will look at the performance of a custom implmentation of a Gaussian blur and
+    # compare it to the performance of OpenCV's implementation.
+    # We will then use scipy to improve the performance of our custom implementation.
+
+    # What is a Gaussian blur?
+    # A common image processing technique that creates a blurring effect by averaging the 
+    # pixels in a neighborhood around each pixel, with the weights of the neighboring pixels determined 
+    # by a Gaussian function.
 
     image = skimage_data.chelsea()/255.0  # Load and normalize the image
 

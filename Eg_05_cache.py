@@ -1,9 +1,3 @@
-# In this example we will use the 'lru_cache' decorator from the 'functools' module to apply memoization for improving performance.
-
-# What is memoization?
-# A common optimisation technique that stores the results of expensive function calls in memory
-# and returns the stored (or "cached") result when the same function is called again with the same inputs.
-
 from functools import lru_cache
 from timeit import default_timer as timer
 import time
@@ -21,7 +15,14 @@ def long_computation(x):
     time.sleep(1)
     return x * x
 
+#ENTRY POINT
 if __name__ == "__main__":
+    # In this example we will use the 'lru_cache' decorator from the 'functools' module to apply memoization for improving performance.
+
+    # What is memoization?
+    # A common optimisation technique that stores the results of expensive function calls in memory
+    # and returns the stored (or "cached") result when the same function is called again with the same inputs.
+
     # Let's time the long_computation function while calling it multiple times with the same input.
     # If you run the code as it is, it should take just over 5 seconds to complete.
     # Add the cache-decorator to the long_computation function by uncommenting the line above its definition and

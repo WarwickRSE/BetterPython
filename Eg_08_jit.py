@@ -1,11 +1,3 @@
-# Just-In-Time (JIT) compilation is an approach that can be used to take advantage of the speed of compiled code
-# while writing the code in plain Python. JIT compilers translate code into machine code at runtime and cache it for future use, 
-# significantly speeding up repeated execution of the same code.
-
-
-# In this example we will use Numba for just-in-time compilation.
-# Numba is a JIT compiler for Python that is best suited for code that use NumpPy arrays and functions, and loops 
-# (see https://numba.readthedocs.io/en/stable/user/5minguide.html for more information).
 import numpy as np
 import cProfile
 import pstats
@@ -49,7 +41,16 @@ def a_function(x):
 def my_numba_function(x, y):
     return a_function(x) * y 
 
+#ENTRY POINT
 if __name__ == "__main__":
+    # Just-In-Time (JIT) compilation is an approach that can be used to take advantage of the speed of compiled code
+    # while writing the code in plain Python. JIT compilers translate code into machine code at runtime and cache it for future use, 
+    # significantly speeding up repeated execution of the same code.
+
+
+    # In this example we will use Numba for just-in-time compilation.
+    # Numba is a JIT compiler for Python that is best suited for code that use NumpPy arrays and functions, and loops 
+    # (see https://numba.readthedocs.io/en/stable/user/5minguide.html for more information).
 
     # As a first example, we look at the performance of matrix multiplication with JIT compilation.
     # Upon the first call to the function, the code is compiled and cached for future use.

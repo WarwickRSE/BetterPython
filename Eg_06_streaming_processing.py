@@ -93,14 +93,14 @@ def main(use_method = 0):
   if a > 0.5:
     start = time.time()
 #    print(streaming_total())
-    print(streaming_total())
+    print(streaming_heavier_processing())
     end = time.time()
     print("Streaming version took {:.3e} s".format(end-start))
 
   else:
     start = time.time()
 #    print(pre_read_total())
-    print(pre_read_total())
+    print(pre_read_heavier_processing())
     end = time.time()
     print("Pre-read version took {:.3e} s".format(end-start))
 
