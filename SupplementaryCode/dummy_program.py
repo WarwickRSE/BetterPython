@@ -1,5 +1,5 @@
 # This code does not do anything useful, but it is used to demonstrate usage of the cProfile module to profile a Python program.
-# (It essentially spends a lot of time doing nothing at all but in a mildly interesting structure.)
+# (It performs a few rather useless calculations and spends some time doing nothing at all.)
 
 from time import sleep
 import numpy as np
