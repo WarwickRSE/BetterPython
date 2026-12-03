@@ -12,7 +12,7 @@ if __name__ == "__main__":
     # This information can be used to identify performance bottlenecks in a program.
     # NOTE: Running a profiler on a program may slow it down significantly.
 
-    # We will focus on function-level hot-path profiling with cProfile, but there are other perfomance metrics that may be of interest,
+    # We will focus on function-level hot-path profiling with cProfile, but there are other performance metrics that may be of interest,
     # such as line-level timings, memory usage or low-level hardware performance.
     # This kind of information can be collected using more advanced profilers not covered here.
     # For some other profilers that can be used with Python, see https://sig-rpc.github.io/profilers/python/
@@ -46,13 +46,13 @@ if __name__ == "__main__":
     # percall: cumtime/ncalls 
     # The last column shows the function name and location.
     # Curly braces indicate that the function is a built-in function or method that is implemented 
-    # in a compiled language. No informatin about the line number is available.
+    # in a compiled language. No information about the line number is available.
 
     # In which functions is the most time spent?
 
     # Visualisation with gprof2dot
     # The profiling results can be visualised using the gprof2dot package.
-    # gprof2dot is a command-line tool for generatiing call graphs from profiling data.
+    # gprof2dot is a command-line tool for generating call graphs from profiling data.
     # Call graphs show which functions call which other functions and how much time is spent in each function.
     # To generate a call graph, install gprof2dot with `pip install gprof2dot` and then run:
     # `gprof2dot -f pstats profile_planets.pstats -o profile_planets.dot`

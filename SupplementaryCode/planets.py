@@ -109,7 +109,7 @@ def run():
     #Approximate from circular motion
     vorb[1:] = np.sqrt(bigG * m_sol * m_earth / np.abs(radii[1:]))
 
-    #Orbital period. Meaninless for sun so ignore
+    #Orbital period. Meaningless for sun so ignore
     porb = np.zeros(nplanets)
     porb[1:] = 2.0*np.pi * radii[1:]/vorb[1:]
     min_porb = np.min(porb[1:])

@@ -49,7 +49,7 @@ if __name__ == "__main__":
 
 
     # In this example we will use Numba for just-in-time compilation.
-    # Numba is a JIT compiler for Python that is best suited for code that use NumpPy arrays and functions, and loops 
+    # Numba is a JIT compiler for Python that is best suited for code that use NumPy arrays and functions, and loops
     # (see https://numba.readthedocs.io/en/stable/user/5minguide.html for more information).
 
     # As a first example, we look at the performance of matrix multiplication with JIT compilation.
@@ -80,12 +80,12 @@ if __name__ == "__main__":
     # In that case, change the decorator to @jit(nopython=True) and try again.
     # You should now see an error message.
 
-    # Explanation of the errror:
+    # Explanation of the error:
     # Numba supports two compilation modes: nopython and object mode. In recent versions, numba jit defaults to nopython mode.
     # In object mode, Numba falls back to using the Python interpreter for unsupported features, which can lead to slower performance.
     # In nopython mode, the compiled function will run entirely without the Python interpreter and the compiler will raise an error if 
     # it encounters any unsupported features (such as custom code in plain Python (no jit decorator), or, for example, pandas data structures).
-    # nopython modes is more restictive but typically results in better performance.
+    # nopython mode is more restrictive but typically results in better performance.
 
     # Next we will revisit the planetary simulation from Eg_01_planets.py.
     # At the top of this file, two versions of the 'run' function are imported: one from planets.py and one from planets_jit.py.

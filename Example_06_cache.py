@@ -52,7 +52,7 @@ if __name__ == "__main__":
     # currsize: The current number of results in the cache.
 
     # Call the fibonacci function with a few different inputs (for example, for all integers from 0 to 9) and 
-    # add a print statement to print fibonnaci.cache_info() at the end.
+    # add a print statement to print fibonacci.cache_info() at the end.
     # The maxsize of the cache was set to 0 above, so you should see that the cache is not actually being used.
     # What happens if you change maxsize to 2 or 3? What happens if you change it to 128?
     # Write your code below.

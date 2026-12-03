@@ -44,7 +44,7 @@ def blur_image(image, kernel_size=5, sigma=1):
 
 #ENTRY POINT
 if __name__ == "__main__":
-    # One of the main reasons why Python is slower than languages like C/C++ or Fortan is that it is an interpreted language.
+    # One of the main reasons why Python is slower than languages like C/C++ or Fortran is that it is an interpreted language.
     # This means that Python code is read, translated into machine code and executed line by line at runtime.
     # For compiled languages, the translation into machine code is a separate step so that execution can be much faster.
     # To combine the advantages of an interpreted language with the speed of compiled languages, we often use a hybrid
@@ -53,7 +53,7 @@ if __name__ == "__main__":
     # Hence, if an optimised implementation of a function is available in a library, using it is often the easiest way to improve 
     # the performance of Python code.
 
-    # In this example we will look at the performance of a custom implmentation of a Gaussian blur and
+    # In this example we will look at the performance of a custom implementation of a Gaussian blur and
     # compare it to the performance of OpenCV's implementation.
     # We will then use scipy to improve the performance of our custom implementation.
 
@@ -91,7 +91,7 @@ if __name__ == "__main__":
     plt.show()
 
     # In this case, we are very lucky that a complete implementation of a Gaussian blur is already available in OpenCV.
-    # But what if we are implementing a new algoithm that is not available in a library?
+    # But what if we are implementing a new algorithm that is not available in a library?
     # Looking at the code, can you guess which of the three functions is likely to be the bottleneck?
     # You can use cProfile to point you in the right direction.
     # Once you've identified the bottleneck, scroll down to the bottom of the file for a hint

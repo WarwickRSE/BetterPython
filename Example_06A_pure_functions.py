@@ -30,7 +30,7 @@ if __name__ == "__main__":
     # 3. Any call to the function can be replaced with its output value without changing the program's behavior.
 
 
-    # Let's demonstrate that add_to_list is impure by prining the same list before and after calling the function.
+    # Let's demonstrate that add_to_list is impure by printing the same list before and after calling the function.
     my_list = [1, 2, 3]
     print("Before calling add_to_list:", my_list)
     my_new_list = add_to_list(my_list, 4)
@@ -55,5 +55,5 @@ if __name__ == "__main__":
 
     # Write your code below to determine which of the two functions is impure.
     # NOTE: It is much easier to show that a function is impure than to show that it is pure.
-    # For the purpose of this exercise, identify a side efffect for one of the functions and demonstrate
+    # For the purpose of this exercise, identify a side effect for one of the functions and demonstrate
     # that the other version does not have the same side effect.
