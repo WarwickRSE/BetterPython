@@ -4,5 +4,4 @@ matplotlib
 numba
 scikit-image
 opencv-python
-graphviz
 gprof2dot

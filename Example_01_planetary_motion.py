@@ -56,10 +56,12 @@ if __name__ == "__main__":
     # Call graphs show which functions call which other functions and how much time is spent in each function.
     # To generate a call graph, install gprof2dot with `pip install gprof2dot` and then run:
     # `gprof2dot -f pstats profile_planets.pstats -o profile_planets.dot`
+    # This generates a dot file, which is a standardised way of representing graphs
+    # The call graph can be rendered as a PNG image using the Graphviz package. 
+    # To do this, install Graphviz (see https://graphviz.org/download/), for example,
+    # `sudo apt install graphviz` (Ubuntu) or `brew install graphviz` (MacOS) and then run:
     # `dot -Tpng profile_planets.dot -o profile_planets.png`
 
-    # The first command generates a dot file, which is a standardised way of representing graphs, and 
-    # the second command generates a PNG image from the dot file.
     # To skip saving the dot file, you can run the following command instead:
     # `gprof2dot -f pstats profile_planets.pstats | dot -Tpng -o profile_planets.png`
 
