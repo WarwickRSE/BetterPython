@@ -57,3 +57,56 @@ if __name__ == "__main__":
     # NOTE: It is much easier to show that a function is impure than to show that it is pure.
     # For the purpose of this exercise, identify a side effect for one of the functions and demonstrate
     # that the other version does not have the same side effect.
+    # Scroll down to see the solution.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# reverse_list2 is the impure function. It modifies the input list.
+# You can test that by printing the list that goes into the function before and
+# after calling the function:
+# mylist = [1,2,3,4,5]
+# rlist = reverse_list1(mylist)
+# print(mylist) # output: [1, 2, 3, 4, 5]
+
+# mylist = [1,2,3,4,5]
+# rlist = reverse_list2(mylist)
+# print(mylist) # output: [5, 4, 3, 2, 1]
