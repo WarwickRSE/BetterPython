@@ -45,7 +45,7 @@ def blur_image(image, kernel_size=5, sigma=1):
 #ENTRY POINT
 if __name__ == "__main__":
     # One of the main reasons why Python is slower than languages like C/C++ or Fortran is that it is an interpreted language.
-    # This means that Python code is read, translated into machine code and executed line by line at runtime.
+    # This means (in simplified terms) that Python code is read, translated into machine code and executed line by line at runtime.
     # For compiled languages, the translation into machine code is a separate step so that execution can be much faster.
     # To combine the advantages of an interpreted language with the speed of compiled languages, we often use a hybrid
     # approach where performance-critical parts of the code are implemented in a compiled language and then called from Python.
