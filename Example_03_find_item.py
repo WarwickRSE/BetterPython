@@ -56,7 +56,7 @@ if __name__ == "__main__":
 
     try:
         # command line arguments
-        # run 'python Eg_03_find_item.py 100000 5 5' to use num_items=100000, num_reps=5, num_lists=5
+        # run 'python Example_03_find_item.py 100000 5 5' to use num_items=100000, num_reps=5, num_lists=5
         num_items = int(sys.argv[1])
         num_reps = int(sys.argv[2])
         num_lists = int(sys.argv[3]) 

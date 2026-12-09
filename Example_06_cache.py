@@ -39,7 +39,7 @@ if __name__ == "__main__":
     # The 'maxsize' parameter of the 'lru_cache' decorator can be used to limit the number of results that are cached.
 
     # NOTE: Memoization can only safely be used with pure functions (functions without side effects).
-    # If you are unfamiliar with the concept of pure functions, you can find more details in Eg_05A_pure_functions.py.
+    # If you are unfamiliar with the concept of pure functions, you can find more details in Example_06A_pure_functions.py.
 
     # Recursive functions are often good candidates for memoization since this makes it more likely that the same function will be called
     # multiple times with the same inputs. The Fibonacci sequence is a classic example of this: The next element of the Fibonacci sequence 

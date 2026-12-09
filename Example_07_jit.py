@@ -92,7 +92,9 @@ if __name__ == "__main__":
     # At the moment, they are identical.
 
     # You may remember from  Eg_01_planets.py that the 'pair_force' function is the slowest part of the code.
-    # Open the SupplementaryCode/planets_jit.py file and add the @jit decorator to the 'pair_force' function.
+    # Open the SupplementaryCode/planets_jit.py file, add 
+    # from numba import jit 
+    # to the top of the file and add the @jit decorator to the 'pair_force' function.
     # and then uncomment and run the code below to compare the performance of the two versions of the planetary simulation.
 
     # start = time.time()
