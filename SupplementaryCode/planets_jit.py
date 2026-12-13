@@ -1,8 +1,11 @@
-# This code simulates the motion of planets in a solar system using Newton's law of gravitation and numerical integration.
+# This code simulates the motion of planets in a solar system using Newton's
+# law of gravitation and numerical integration.
 
 
-# See also: https://warwick.ac.uk/research/rtp/sc/rse/training/acceleratingpython/01_intro_slides.pdf
-#           https://github.com/WarwickRSE/AcceleratingPython/tree/master/Planets
+# See also:
+# https://warwick.ac.uk/research/rtp/sc/rse/training/acceleratingpython/
+# 01_intro_slides.pdf
+# https://github.com/WarwickRSE/AcceleratingPython/tree/master/Planets
 
 
 # Some constants for the simulation
@@ -33,7 +36,8 @@ def pair_force(x1, x2, m1, m2):
     Returns:
     --------
     f : array_like
-        Gravitational force vector acting on the first object due to the second object.
+        Gravitational force vector acting on the first object due to the 
+        second object.
     """
 
     global bigG, r_au
@@ -69,19 +73,26 @@ def integrate(positions, velocities, masses, dt):
     vout = np.zeros((nplanets,2))
 
     #Calculate forces on planets and update velocities to half timestep
-    #Note the lower bound of p1. No force on sun. Set to 0 to include this effect
+    #Note the lower bound of p1. No force on sun. Set to 0 to include this
+    #effect
     for p1 in range(1, nplanets):
         f = np.zeros(2)
         for p2 in range(0, nplanets):
             if p1 == p2: continue #no self force
-            f += pair_force(positions[p1,:], positions[p2,:], masses[p1], masses[p2])
+            f += pair_force(
+                positions[p1,:], 
+                positions[p2,:], 
+                masses[p1], 
+                masses[p2]
+            )
         vprime[p1,:] = velocities[p1,:] + dt/2.0 * f/masses[p1]
 
     #Update positions using half timestep velocities
     pout = positions + dt * vprime
 
     #Calculate forces on planets and update velocities to full timestep
-    #Note the lower bound of p1. No force on sun. Set to 0 to include this effect
+    #Note the lower bound of p1. No force on sun. Set to 0 to include this
+    #effect
     for p1 in range(1, nplanets):
         f = np.zeros(2)
         for p2 in range(0, nplanets):
@@ -94,14 +105,36 @@ def integrate(positions, velocities, masses, dt):
 
 def run():
     """
-    Sets up the initial conditions, determines the timestep and number of iterations needed for one
-    orbit of Pluto and then runs for that long
+    Sets up the initial conditions, determines the timestep and number of 
+    iterations needed for one orbit of Pluto and then runs for that long
     """
 
     global m_sol, m_earth, r_au
 
-    mass = np.array([m_sol, 0.0553,0.815,1.0,0.11,317.8,95.2,14.6,17.2, 0.002]) * m_earth
-    radii = np.array([0.0, 0.39, 0.723, 1.0, 1.524, 5.203, 9.539, 19.18, 30.06, 39.53]) * r_au
+    mass = np.array([
+        m_sol, 
+        0.0553,
+        0.815,
+        1.0,
+        0.11,
+        317.8,
+        95.2,
+        14.6,
+        17.2,
+        0.002
+    ]) * m_earth
+    radii = np.array([
+        0.0, 
+        0.39, 
+        0.723, 
+        1.0, 
+        1.524, 
+        5.203, 
+        9.539, 
+        19.18, 
+        30.06, 
+        39.53
+    ]) * r_au
     nplanets = np.shape(mass)[0]
 
     vorb = np.zeros(nplanets)
