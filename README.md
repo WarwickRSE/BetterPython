@@ -1,16 +1,20 @@
 # Examples for 'Better Python' part 2
 
-This repository contains examples for Part 2 of the training course 'Better Python' run at the University of Warwick in December 2026
+This repository contains examples for Part 2 of the training course 'Better 
+Python' run at the University of Warwick in December 2026
 
-To run the examples, create a virtual environment, activate it and install the required python packages with pip.
+To run the examples, create a virtual environment, activate it and install the 
+required python packages with pip.
+
 ```
 python -m venv my-venv
 source ./my-venv/bin/activate
 pip install -r requirements.txt
 ```
 
-To work through and Example, go to the line with `#ENTRY POINT` and read through the information and instruction.
-If anything is unclear or you get stuck ask for help.
+To work through and Example, go to the line with `#ENTRY POINT` and read 
+through the information and instruction. If anything is unclear or you get 
+stuck ask for help.
 
 ## 1. Profiling with cProfile
 

@@ -1,5 +1,7 @@
-# This code does not do anything useful, but it is used to demonstrate usage of the cProfile module to profile a Python program.
-# (It performs a few rather useless calculations and spends some time doing nothing at all.)
+# This code does not do anything useful, but it is used to demonstrate usage
+# of the cProfile module to profile a Python program.
+# (It performs a few rather useless calculations and spends some time doing
+# nothing at all.)
 
 from time import sleep
 import numpy as np
@@ -7,8 +9,9 @@ import numpy as np
 def gaussian_kernel(size, sigma=1):
     """
     Generates a 2D Gaussian kernel.
-    These are the weights that will be multiplied with the color values for each pixel in a neighbourhood
-    around a pixel when averaging the colors to create the blurring effect.
+    These are the weights that will be multiplied with the color values for 
+    each pixel in a neighbourhood around a pixel when averaging the colors to 
+    create the blurring effect.
     """
     ax = np.linspace(-(size // 2), size // 2, size)
     xx, yy = np.meshgrid(ax, ax)
@@ -18,14 +21,21 @@ def gaussian_kernel(size, sigma=1):
 def convolve(image, kernel):
     """
     Applies a convolution operation to an image using a given kernel.
-    This is the part where the colors of the pixels are averaged together to create the blurring effect.
+    This is the part where the colors of the pixels are averaged together to 
+    create the blurring effect.
     """
-    blurred_image = np.zeros((image.shape[0] - kernel.shape[0] + 1, image.shape[1] - kernel.shape[1] + 1, image.shape[2]))
+    blurred_image = np.zeros((
+        image.shape[0] - kernel.shape[0] + 1, 
+        image.shape[1] - kernel.shape[1] + 1, 
+        image.shape[2]))
     kernel_size = kernel.shape[0]
     for i in range(blurred_image.shape[0]):
         for j in range(blurred_image.shape[1]):
             region = image[i:i + kernel_size, j:j + kernel_size]
-            blurred_image[i, j] = np.sum(region * kernel[:, :, np.newaxis], axis=(0, 1))
+            blurred_image[i, j] = np.sum(
+                region * kernel[:, :, np.newaxis], 
+                axis=(0, 1)
+            )
     return blurred_image
 
 def blur_image(image, kernel_size=5, sigma=1):
@@ -34,11 +44,16 @@ def blur_image(image, kernel_size=5, sigma=1):
 
     # Pad the image to handle borders
     pad_width = kernel_size // 2
-    padded_image = np.pad(image, ((pad_width, pad_width), (pad_width, pad_width), (0, 0)), mode='reflect')
+    padded_image = np.pad(
+        image, 
+        ((pad_width, pad_width), (pad_width, pad_width), (0, 0)),
+          mode='reflect'
+    )
 
     # Convolve the kernel over the image
     blurred_image = convolve(padded_image, kernel)
-    blurred_image = np.clip(blurred_image, 0, 1)  # Ensure pixel values are in the range [0, 1]
+    blurred_image = np.clip(blurred_image, 0, 1)
+    # Ensure pixel values are in the range [0, 1]
 
     return blurred_image
 
@@ -78,11 +93,14 @@ class Solver:
     def solve(self):
         Material_properties, Geometry_data = self.input_data
         # Simulate some computation using the input data
-        result = np.zeros((Material_properties.shape[0], Geometry_data.shape[1]))
+        result = np.zeros(
+            (Material_properties.shape[0], Geometry_data.shape[1])
+        )
         for i in range(Material_properties.shape[0]):
             for j in range(Geometry_data.shape[1]):
                 for k in range(Material_properties.shape[1]):
-                    result[i, j] += Material_properties[i, k] * Geometry_data[k, j]
+                    result[i, j] += Material_properties[i, k] \
+                        * Geometry_data[k, j]
 
         return result
 class Simulator:

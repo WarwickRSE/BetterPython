@@ -12,11 +12,15 @@ def my_function(list_a, list_b):
 #ENTRY POINT
 if __name__ == "__main__":
     # Loops are one of the most common culprits for slow code in Python.
-    # Vectorization is a technique that can be used to improve the performance of such code.
-    # It refers to the practice of applying a single operation to an entire array or 
+    # Vectorization is a technique that can be used to improve the performance
+    # of such code.
+    # It refers to the practice of applying a single operation to an entire
+    # array or
     # list of values, rather than iterating through the values one at a time.
-    # Many Numpy functions are vectorized (i.e., they can operate on entire arrays at once),
-    # and are written in a lower-level compiled language avoiding typical Python overheads 
+    # Many Numpy functions are vectorized (i.e., they can operate on entire
+    # arrays at once),
+    # and are written in a lower-level compiled language avoiding typical
+    # Python overheads
     # such as dynamic typing and runtime interpretation.
 
     # Let's look at a very simple example.
@@ -38,12 +42,16 @@ if __name__ == "__main__":
 
     print("Speedup:", (t2 - t1) / (t4 - t3))
 
-    # Write an alternate implementation of my_function that uses vectorization and compare the performance of the two implementations.
+    # Write an alternate implementation of my_function that uses vectorization
+    # and compare the performance of the two implementations.
 
 
-    # Numpy also provides a number of functions that can be used to perform common operations on arrays, such as np.sum(), np.mean(), np.max(), etc. 
-    # These functions are also vectorized and can be used to improve the performance of code that performs these operations on large arrays.
-    # Let's look at a simple example of using np.sum() to compute the sum of all elements in a large array.
+    # Numpy also provides a number of functions that can be used to perform
+    # common operations on arrays, such as np.sum(), np.mean(), np.max(), etc.
+    # These functions are also vectorized and can be used to improve the
+    # performance of code that performs these operations on large arrays.
+    # Let's look at a simple example of using np.sum() to compute the sum of
+    # all elements in a large array.
     arr = np.random.rand(1_000_000)
 
     t1 = time.time()
