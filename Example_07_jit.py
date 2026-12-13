@@ -111,7 +111,7 @@ if __name__ == "__main__":
     # imported: one from planets.py and one from planets_jit.py.
     # At the moment, they are identical.
 
-    # You may remember from  Eg_01_planets.py that the 'pair_force' 
+    # You may remember from  Example_01_planets.py that the 'pair_force' 
     # function is the slowest part of the code.
     # Open the SupplementaryCode/planets_jit.py file, add 
     # from numba import jit 
