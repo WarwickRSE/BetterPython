@@ -58,21 +58,20 @@ def blur_image(image, kernel_size=5, sigma=1):
 
 #ENTRY POINT
 if __name__ == "__main__":
-    # One of the main reasons why Python is slower than languages like C/C++
+    # One of the main reasons why Python is slower than languages like C/C++ 
     # or Fortran is that it is an interpreted language.
-    # This means that, in simplified terms, Python code is read, translated
-    # into machine code and executed line by line at runtime.
-    # For compiled languages, the translation into machine code is a separate
-    # step so that execution can be much faster.
-    # To combine the advantages of an interpreted language with the speed of
-    # compiled languages, we often use a hybrid
-    # approach where performance-critical parts of the code are implemented in
-    # a compiled language and then called from Python.
-    # This is the approach taken by many popular Python libraries such as
-    # NumPy, SciPy etc.
-    # Hence, if an optimised implementation of a function is available in a
-    # library, using it is often the easiest way to improve
-    # the performance of Python code.
+    # This means (in simplified terms) that Python code is read, translated 
+    # into machine code and executed line by line at runtime. For compiled 
+    # languages, the translation into machine code is a separate step so that 
+    # execution can be much faster.
+    # To combine the advantages of an interpreted language with the speed of 
+    # compiled languages, we often use a hybrid approach where performance-
+    # critical parts of the code are implemented in a compiled language and 
+    # then called from Python.
+    # This is the approach taken by many popular Python libraries such as NumPy, 
+    # SciPy etc. Hence, if an optimised implementation of a function is available 
+    # in a library, using it is often the easiest way to improve the performance 
+    # of Python code.
 
     # In this example we will look at the performance of a custom
     # implementation of a Gaussian blur and
